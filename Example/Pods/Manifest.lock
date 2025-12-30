@@ -1,0 +1,53 @@
+PODS:
+  - Expecta (1.0.6)
+  - "Expecta+Snapshots (3.2.0)":
+    - Expecta (~> 1.0)
+    - iOSSnapshotTestCase (~> 8.0)
+    - Specta (~> 2.0)
+  - FBSnapshotTestCase (2.1.4):
+    - FBSnapshotTestCase/SwiftSupport (= 2.1.4)
+  - FBSnapshotTestCase/Core (2.1.4)
+  - FBSnapshotTestCase/SwiftSupport (2.1.4):
+    - FBSnapshotTestCase/Core
+  - iOSSnapshotTestCase (8.0.0):
+    - iOSSnapshotTestCase/SwiftSupport (= 8.0.0)
+  - iOSSnapshotTestCase/Core (8.0.0)
+  - iOSSnapshotTestCase/SwiftSupport (8.0.0):
+    - iOSSnapshotTestCase/Core
+  - MBProgressHUD (1.2.0)
+  - mvvm (0.1.0)
+  - Specta (2.0.0)
+
+DEPENDENCIES:
+  - Expecta
+  - "Expecta+Snapshots"
+  - FBSnapshotTestCase
+  - MBProgressHUD
+  - mvvm (from `../`)
+  - Specta
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - Expecta
+    - "Expecta+Snapshots"
+    - FBSnapshotTestCase
+    - iOSSnapshotTestCase
+    - MBProgressHUD
+    - Specta
+
+EXTERNAL SOURCES:
+  mvvm:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  Expecta: 3b6bd90a64b9a1dcb0b70aa0e10a7f8f631667d5
+  "Expecta+Snapshots": 7a3ac7ad2b9bae43aadb4dca08113bb495c98f3e
+  FBSnapshotTestCase: 094f9f314decbabe373b87cc339bea235a63e07a
+  iOSSnapshotTestCase: a670511f9ee3829c2b9c23e6e68f315fd7b6790f
+  MBProgressHUD: 3ee5efcc380f6a79a7cc9b363dd669c5e1ae7406
+  mvvm: 46a9abb382f6fed345e48bf1403d03b78e37651a
+  Specta: b79d84043684b35ffdc2680df578dc318ec2efc2
+
+PODFILE CHECKSUM: f4ca38b3642bb08ef8e892e5e000f2f8bdcc9862
+
+COCOAPODS: 1.16.2

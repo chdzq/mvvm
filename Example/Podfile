@@ -1,8 +1,12 @@
+source 'https://github.com/CocoaPods/Specs.git'
+
 use_frameworks!
 
-platform :ios, '10.0'
+platform :ios, '18.0'
 
 target 'mvvm_Example' do
+  pod 'MBProgressHUD'
+
   pod 'mvvm', :path => '../'
 
   target 'mvvm_Tests' do
@@ -12,5 +16,13 @@ target 'mvvm_Example' do
     pod 'Expecta'
     pod 'FBSnapshotTestCase'
     pod 'Expecta+Snapshots'
+  end
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '12.0'
+    end
   end
 end

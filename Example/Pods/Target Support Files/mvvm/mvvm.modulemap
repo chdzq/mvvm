@@ -1,0 +1,6 @@
+framework module mvvm {
+  umbrella header "mvvm-umbrella.h"
+
+  export *
+  module * { export * }
+}

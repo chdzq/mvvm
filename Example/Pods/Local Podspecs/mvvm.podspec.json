@@ -1,0 +1,22 @@
+{
+  "name": "mvvm",
+  "version": "0.1.0",
+  "summary": "A short description of mvvm.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/张奇/mvvm",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "张奇": "zhangqi_248@qq.com"
+  },
+  "source": {
+    "git": "https://github.com/张奇/mvvm.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source_files": "mvvm/Classes/**/*"
+}
